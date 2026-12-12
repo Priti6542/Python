@@ -1,16 +1,19 @@
 #Program to accept two number from user and perform the arithmetic operations
 
-a=10
-b=20
+print("Enter First Number:")
+a=int(input())
+
+print("Enter Second Number:")
+b=int(input())
 
 Add=a+b
-print(Add)
+print("Addition is:", Add)
 
 Mult=a*b
-print(Mult)
+print("Multiplication is:", Mult)
 
 Sub=a-b
-print(Sub)
+print("Subtraction is:", Sub)
 
 Div=a/b
-print(Div)
+print("Division is:", Div)
