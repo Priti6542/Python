@@ -1,9 +1,7 @@
 from functools import reduce
 
 CheckEven =lambda No: (No % 2 == 0)
-
 Increament = lambda No: No + 1
-
 Addition =lambda A,B: A + B
 
 def main():
