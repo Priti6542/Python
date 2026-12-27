@@ -13,12 +13,12 @@ def SumOdd(No):
     print("Sum Of Odd Elements: ",Sum)
 
 def main():
-    start_time = time.perf_counter
+    start_time = time.perf_counter()
     SumEven(900000000)
     SumOdd(900000000)
-    end_time = time.perf_counter
+    end_time = time.perf_counter()
 
-    print(f"Time required: {end_time - start_time:.4f}")
+    print(f"Time required: {end_time- start_time:.4f}")
 
 
    
