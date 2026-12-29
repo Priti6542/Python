@@ -6,7 +6,7 @@ def main():
     No1 = int(input("Enter First NUmber :"))
     No2 = int(input("Enter Second Number:"))
     Result = Multiplication(No1, No2)
-    print("Addition is: ",Result)
+    print("Multiplication is: ",Result)
 
 
 if __name__ == "__main__":

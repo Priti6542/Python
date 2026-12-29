@@ -1,5 +1,4 @@
 #Write a lambda function which accepts one number and return true if divisible by 5.
-#check number is odd using lambda if num odd return tru otherwise false
 
 Divisible = lambda No1: True if No1%5==0 else False
      
